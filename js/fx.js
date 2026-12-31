@@ -1,0 +1,13 @@
+(()=>{if(!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.card3').forEach(c=>gsap.fromTo(c.querySelector('.pk'),{y:160,rotate:-14,scale:.8},{y:0,rotate:-4,scale:1,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'top 20%',scrub:true}}));
+document.querySelectorAll('.scene').forEach(s=>{const st={trigger:s,start:'top bottom',end:'bottom top',scrub:true};
+s.querySelectorAll('[data-depth]').forEach(e=>gsap.fromTo(e,{yPercent:+e.dataset.depth},{yPercent:-e.dataset.depth,ease:'none',scrollTrigger:st}));
+gsap.fromTo(s.querySelector('.say'),{scale:.8,opacity:0},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:s,start:'top 80%',end:'top 15%',scrub:true}})});
+document.querySelectorAll('[data-from]').forEach(e=>gsap.from(e,{...JSON.parse(e.dataset.from),ease:'none',scrollTrigger:{trigger:e.closest('.flow'),start:'top 75%',end:'center 50%',scrub:1}}));
+gsap.utils.toArray('.ing').forEach((e,i)=>gsap.from(e,{x:i%3===1?160:-160,y:120-i%3*90,scale:.2,opacity:0,ease:'none',scrollTrigger:{trigger:e.closest('.card3'),start:'top 70%',end:'top 15%',scrub:1}}));
+gsap.utils.toArray('.deep').forEach(s=>{const st=()=>({trigger:s,start:'top bottom',end:'bottom top',scrub:1});
+s.querySelectorAll('.dp').forEach(e=>gsap.fromTo(e,{y:+e.dataset.speed,rotate:+e.dataset.turn},{y:-e.dataset.speed,rotate:-e.dataset.turn/3,ease:'none',scrollTrigger:st()}));
+const w=s.querySelector('.word'),d=+w.dataset.drift;gsap.fromTo(w,{xPercent:d<0?0:-40},{xPercent:d<0?-40:0,ease:'none',scrollTrigger:st()})});
+addEventListener('load',()=>ScrollTrigger.refresh());
+})();
