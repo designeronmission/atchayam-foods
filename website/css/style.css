@@ -385,7 +385,7 @@ body {
     align-items: center;
     gap: 12px;
     padding-block: 8px;
-        padding: 20px 10px;
+    padding: 20px 10px;
 }
 
 .brand {
@@ -628,7 +628,6 @@ html {
 .bar {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
-    padding-block: 6px
 }
 
 
