@@ -384,7 +384,8 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding-block: 8px
+    padding-block: 8px;
+        padding: 20px 10px;
 }
 
 .brand {
