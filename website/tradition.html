@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Taste of Tradition | Atchayam Foods</title>
+    <meta name="claude:search"
+        content="Online shop for Atchayam Foods, a Madurai maker of homemade masalas, podis and moringa mixes. Tells the brand story, shows pouch packaging designs, and takes orders through a cart and WhatsApp.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="img/fav.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@75..125,300..800&family=Mukta+Malar:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css?v=3" rel="stylesheet">
+</head>
+
+<body>
+    <script src="js/header.js"></script>
+    <main>
+        <section class="container page-head">
+            <div class="shop-head">
+                <h2 class="s-p">Taste of Tradition</h2>
+                <nav class="breadcrumbs" aria-label="Breadcrumb" id="breadcrumbs"></nav>
+            </div>
+            <p class="shop-desc">
+                Masalas, podis and moringa mixes for home cooking, each packed in Madurai.
+            </p>
+        </section>
+        <section id="story" class="container"></section>
+    </main>
+    <a class="fab" href="https://wa.me/919789155896?text=I%20want%20to%20place%20an%20order" target="_blank"
+        rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" aria-hidden="true">
+            <path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z" />
+            <path d="M8.5 8c0 4 3.500 7.500 7.500 7.500l1-2-2.500-1-1 1c-1.500-.5-2.500-1.500-3-3l1-1-1-2.500z" />
+        </svg><span>Place order</span></a>
+    <script src="js/footer.js"></script>
+    <div class="offcanvas offcanvas-end" id="cart" tabindex="-1" aria-labelledby="ct">
+        <div class="offcanvas-header">
+            <h2 id="ct">Your cart</h2><button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="lines"></div>
+            <p class="fw-bold fs-5" id="total"></p>
+            <form id="order"><input class="form-control mb-2" name="n" placeholder="Name" required><input
+                    class="form-control mb-2" name="p" type="tel" pattern="[0-9+ ]{10,15}" placeholder="Phone number"
+                    required><textarea class="form-control mb-2" name="a" placeholder="Delivery address with PIN code"
+                    required></textarea><button class="btn btn-main w-100">Send order on WhatsApp</button>
+                <p class="small mt-2" id="msg" role="status"></p>
+            </form>
+        </div>
+    </div>
+    <div class="modal fade" id="detail" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body row g-3" id="info"></div>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/products.js?v=3"></script>
+    <script src="js/app.js?v=3"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/shop.js?v=3"></script>
+    <script src="js/fx.js?v=1.1"></script>
+</body>
+
+</html>

@@ -9,7 +9,7 @@
     <link rel="icon" type="image/png" href="img/fav.png">
     <link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@75..125,300..800&family=Mukta+Malar:wght@400;600;800&display=swap" rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style.css?v=3" rel="stylesheet">
     <style>
         .pg { padding-top: 2rem; padding-bottom: 4rem; }
         .crumbs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.2rem; font-size: .95rem; }
@@ -177,42 +177,17 @@
     </style>
 </head>
 <body>
-    <header class="top">
-        <div class="container bar">
-            <a class="brand" href="index.html#top">
-                <img src="img/logo.png" alt="">
-            </a>
-            <nav class="collapse d-lg-flex menu" id="menu">
-                <a class="nav-link" href="index.html#top">Home</a>
-                <a class="nav-link" href="index.html#story">Taste of Tradition</a>
-                <a class="nav-link" href="index.html#shop">Shop</a>
-                <a class="nav-link" href="index.html#about">Vision &amp; mission</a>
-                <a class="nav-link" href="index.html#contact">Contact</a>
-            </nav>
-            <div class="tools">
-                <button class="cartbtn" onclick="location.href='cart.html'" aria-label="Open cart">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="M3 4h2l2.5 11h10L20 7H6" />
-                        <circle cx="9" cy="20" r="1.3" />
-                        <circle cx="17" cy="20" r="1.3" />
-                    </svg>
-                    <span id="count">0</span>
-                </button>
-                <button class="navbar-toggler d-lg-none" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu">☰</button>
-            </div>
-        </div>
-    </header>
+    <script src="js/header.js"></script>
 
     <main class="container pg">
-        <nav class="crumbs" aria-label="Breadcrumb">
-            <a href="index.html">Home</a>
-            <span>Cart</span>
-        </nav>
+        <div class="shop-head">
+                <h2 class="s-p">Shopping cart</h2>
+                <nav class="breadcrumbs" aria-label="Breadcrumb" id="breadcrumbs"></nav>
+            </div>
 
         <form class="oform cgrid" data-src="cart" id="cartForm">
             <div>
                 <div class="panel" style="margin-bottom: 1.8rem;">
-                    <h1>Shopping cart</h1>
                     <div id="clist"></div>
                 </div>
                 <div class="panel" id="addr">
@@ -252,7 +227,7 @@
                     Place order on WhatsApp
                 </button>
                 <p class="small mt-2 msg" role="status"></p>
-                <a class="btn btn-outline-dark w-100" href="index.html#shop">Continue shopping</a>
+                <a class="btn btn-outline-dark w-100" href="shop.html">Continue shopping</a>
                 <div class="mt-3 small" style="color: #4b3e2e; line-height: 1.6;">
                     <p class="mb-1">✓ Delivery within India, 3–7 working days after dispatch</p>
                     <p class="mb-1">✓ Shipping charge confirmed before you pay</p>
@@ -265,62 +240,22 @@
         <div class="more" id="also"></div>
     </main>
 
-    <footer id="contact">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <img src="img/logo.png" alt="Atchayam Foods logo">
-                    <p class="mt-3">Masala and millet value-added products. Quality, purity and trust for every household.</p>
-                </div>
-                <div class="col-6 col-md-2 col-links">
-                    <h3>Menu</h3>
-                    <a href="index.html#top">Home</a>
-                    <a href="index.html#story">Taste of Tradition</a>
-                    <a href="index.html#shop">Shop</a>
-                    <a href="index.html#about">Vision &amp; mission</a>
-                    <a href="index.html#policies">Delivery &amp; returns</a>
-                    <a href="index.html#contact">Contact</a>
-                </div>
-                <div class="col-6 col-md-3 col-links">
-                    <h3>Products</h3>
-                    <a href="index.html#shop" data-cat="Herbal personal care">Herbal personal care</a>
-                    <a href="index.html#shop" data-cat="Instant cooking masalas">Instant cooking masalas</a>
-                    <h3 class="mt-3">Policies</h3>
-                    <a href="index.html#shipping">Shipping and delivery</a>
-                    <a href="index.html#returns">Returns and refunds</a>
-                </div>
-                <div class="col-md-3">
-                    <h3>Visit us</h3>
-                    <p>116, 3rd Street, Sammattipuram,<br>Madurai 625016, Tamil Nadu</p>
-                    <p>FSSAI 22423574000132</p>
-                </div>
-            </div>
-            <iframe class="map" title="Atchayam Foods location" loading="lazy" src="https://maps.google.com/maps?q=116,+3rd+Street,+Sammattipuram,+Madurai+625016&output=embed"></iframe>
-            <p class="copy-r">© <span id="year">2026</span> Atchayam Foods. All rights reserved.</p>
-        </div>
-    </footer>
+    <script src="js/footer.js"></script>
 
     <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/products.js"></script>
-    <script src="js/shop.js"></script>
+    <script src="js/products.js?v=3"></script>
+    <script src="js/shop.js?v=3"></script>
     <script>
         /* ============================================================
            Cart page — synced with shop.js
-           Storage key: "atc4"   Format: { "0": 2, "3": 1 }
+           Storage key: "atc5"   Format: { "0": 2, "3": 1 }
            Right side of each row: qty → amount → remove
            ============================================================ */
 
-        const CART_KEY = 'atc4';
+        const CART_KEY = 'atc5';
 
         /* Manual prices for every product */
-        const MANUAL_PRICES = {
-            '0': 60,   // Face Turmeric Powder
-            '1': 80,   // Herbal Shikakai Powder
-            '2': 88,   // Herbal Bath Powder
-            '3': 95,   // Magic 65 Masala
-            '4': 110,  // Paneer Butter Masala
-            '5': 90    // Gravy Masala
-        };
+        const MANUAL_PRICES = {}; /* prices now come from js/products.js */
 
         function getCart() {
             try { return JSON.parse(localStorage.getItem(CART_KEY)) || {}; }
@@ -366,7 +301,7 @@
                             <circle cx="17" cy="20" r="1.3" />
                         </svg>
                         <p>Your cart is empty.</p>
-                        <a href="index.html#shop" class="btn btn-gold">Browse products</a>
+                        <a href="shop.html" class="btn btn-gold">Browse products</a>
                     </div>`;
                 sum.innerHTML = `<div class="summary-line total"><span>Total</span><span>₹0</span></div>`;
                 return;

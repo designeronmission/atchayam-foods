@@ -5,410 +5,106 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="robots" content="noindex, nofollow">
-    <title>Atchayam Foods: homemade masalas and millet mixes</title>
-<link rel="icon" type="image/png" href="img/fav.png">
+    <title>Atchayam Foods: homemade masalas and podis</title>
+    <link rel="icon" type="image/png" href="img/fav.png">
     <link
         href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@75..125,300..800&family=Mukta+Malar:wght@400;600;800&display=swap"
         rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css?v=1.1" rel="stylesheet">
+    <link href="css/style.css?v=3" rel="stylesheet">
     <style>
-        .pg {
-            max-width: 1280px;
-            padding-top: 1.25rem;
-            padding-bottom: 3rem
-        }
-
-        .fab {
-            display: none
-        }
-
-        .crumbs {
-            margin-bottom: 1rem
-        }
-
-        .pp {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            gap: 2.5rem;
-            align-items: start
-        }
-
-        .pp-gal {
-            position: sticky;
-            top: 120px;
-            display: grid;
-            grid-template-columns: 72px minmax(0, 1fr);
-            gap: .75rem
-        }
-
-        .pp-th {
-            display: flex;
-            flex-direction: column;
-            gap: .5rem
-        }
-
-        .pp-th button {
-            width: 72px;
-            height: 72px;
-            padding: 4px;
-            background: #fff;
-            border: 2px solid #e8dab0;
-            border-radius: 12px
-        }
-
-        .pp-th button[aria-pressed=true] {
-            border-color: #14532d
-        }
-
-        .pp-th img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain
-        }
-
-        .pp-shot {
-            width: 100%;
-            height: min(600px, 70vh);
-            object-fit: contain;
-            padding: 1.25rem;
-            border-radius: 20px;
-            background: #f7efd9
-        }
-
-        .pp h1 {
-            font-size: clamp(1.9rem, 3vw, 2.6rem);
-            color: #14532d;
-            margin: 0
-        }
-
-        .pp-ta {
-            color: #6b5e4e;
-            font-size: 1.2rem;
-            margin: 0
-        }
-
-        .pp-price {
-            font-size: 2rem;
-            font-weight: 800;
-            color: #a8120f;
-            margin: .75rem 0 .25rem
-        }
-
-        .pp-price small {
-            font-size: 1rem;
-            color: #6b5e4e;
-            font-weight: 500
-        }
-
-        .pp-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: .5rem;
-            list-style: none;
-            padding: 0;
-            margin: .75rem 0
-        }
-
-        .pp-tags li {
-            background: #eef5e9;
-            color: #14532d;
-            border-radius: 30px;
-            padding: .3rem .8rem;
-            font-weight: 600;
-            font-size: .9rem
-        }
-
-        .pp-buy {
-            display: grid;
-            grid-template-columns: auto 1fr 1fr;
-            gap: .75rem;
-            margin: 1.25rem 0;
-            padding: 1.25rem 0;
-            border-block: 1px solid #e8dab0
-        }
-
-        .pp-buy .btn {
-            min-height: 50px;
-            font-weight: 800;
-            border-radius: 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center
-        }
-
-        .pp-add {
-            background: #f2b824;
-            color: #2b2118
-        }
-
-        .pp-add:hover {
-            background: #dca60f
-        }
-
-        .pp-now {
-            background: #14532d;
-            color: #fff
-        }
-
-        .pp-now:hover {
-            background: #0b3d1f;
-            color: #fff
-        }
-
-        .pp-qty {
-            display: flex;
-            align-items: center;
-            border: 1px solid #14532d;
-            border-radius: 40px;
-            overflow: hidden
-        }
-
-        .pp-qty button {
-            width: 44px;
-            height: 100%;
-            min-height: 48px;
-            border: 0;
-            background: #eef5e9;
-            color: #14532d;
-            font-size: 1.4rem
-        }
-
-        .pp-qty output {
-            min-width: 44px;
-            text-align: center;
-            font-weight: 800
-        }
-
-        .pp-card {
-            background: #fffdf6;
-            color: #2b2118;
-            border: 1px solid #e8dab0;
-            border-radius: 18px;
-            padding: 1.25rem
-        }
-
-        .pp-card h2,
-        .pp-h {
-            font-size: 1.3rem;
-            color: #14532d;
-            margin-bottom: .9rem
-        }
-
-        .ing-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: .5rem;
-            list-style: none;
-            padding: 0;
-            margin: 0
-        }
-
-        .ing-list li {
-            background: #f1e8c8;
-            border-radius: 30px;
-            padding: .3rem .8rem
-        }
-
-        .pp-info {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.25rem;
-            margin-top: 2rem
-        }
-
-        .pp-info dl {
-            display: grid;
-            grid-template-columns: 130px 1fr;
-            margin: 0
-        }
-
-        .pp-info dt,
-        .pp-info dd {
-            padding: .55rem 0;
-            margin: 0;
-            border-bottom: 1px solid #efe6cc
-        }
-
-        .pp-ship {
-            grid-column: 1/-1;
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem
-        }
-
-        .pp-ship b {
-            display: block;
-            color: #14532d
-        }
-
-        .more {
-            display: grid;
-            grid-template-columns: repeat(5, minmax(0, 1fr));
-            gap: 1rem
-        }
-
-        .more .mc {
-            padding: .75rem
-        }
-
-        .more .mc img {
-            width: 100%;
-            height: 190px;
-            object-fit: contain
-        }
+        .pg { padding-top: 1.25rem; padding-bottom: 3rem }
+        .fab { display: none }
+        .crumbs { margin-bottom: 1rem }
+        .pp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start }
+        .pp-gal { position: sticky; top: 120px; display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: .75rem }
+        .pp-th { display: flex; flex-direction: column; gap: .5rem }
+        .pp-th button { width: 72px; height: 72px; padding: 4px; background: #fff; border: 2px solid #e8dab0; border-radius: 12px }
+        .pp-th button[aria-pressed=true] { border-color: #14532d }
+        .pp-th img { width: 100%; height: 100%; object-fit: contain }
+        .pp-shot { width: 100%; height: min(600px, 70vh); object-fit: contain; padding: 1.25rem; border-radius: 20px; background: #f7efd9 }
+        .pp h1 { font-size: clamp(1.9rem, 3vw, 2.6rem); color: #14532d; margin: 0 }
+        .pp-ta { color: #6b5e4e; font-size: 1.2rem; margin: 0 }
+        .pp-price { font-size: 2rem; font-weight: 800; color: #a8120f; margin: .75rem 0 .25rem }
+        .pp-price small { font-size: 1rem; color: #6b5e4e; font-weight: 500 }
+        .pp-tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: .75rem 0 }
+        .pp-tags li { background: #eef5e9; color: #14532d; border-radius: 30px; padding: .3rem .8rem; font-weight: 600; font-size: .9rem }
+        .pp-buy { display: grid; grid-template-columns: auto 1fr 1fr; gap: .75rem; margin: 1.25rem 0; padding: 1.25rem 0; border-block: 1px solid #e8dab0 }
+        .pp-buy .btn { min-height: 50px; font-weight: 800; border-radius: 40px; display: flex; align-items: center; justify-content: center }
+        .pp-add { background: #f2b824; color: #2b2118 }
+        .pp-add:hover { background: #dca60f }
+        .pp-now { background: #14532d; color: #fff }
+        .pp-now:hover { background: #0b3d1f; color: #fff }
+        .pp-qty { display: flex; align-items: center; border: 1px solid #14532d; border-radius: 40px; overflow: hidden }
+        .pp-qty button { width: 44px; height: 100%; min-height: 48px; border: 0; background: #eef5e9; color: #14532d; font-size: 1.4rem }
+        .pp-qty output { min-width: 44px; text-align: center; font-weight: 800 }
+        .pp-card { background: #fffdf6; color: #2b2118; border: 1px solid #e8dab0; border-radius: 18px; padding: 1.25rem }
+        .pp-card h2, .pp-h { font-size: 1.3rem; color: #14532d; margin-bottom: .9rem }
+        .ing-list { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 }
+        .ing-list li { background: #f1e8c8; border-radius: 30px; padding: .3rem .8rem }
+        .pp-info { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2rem }
+        .pp-info dl { display: grid; grid-template-columns: 130px 1fr; margin: 0 }
+        .pp-info dt, .pp-info dd { padding: .55rem 0; margin: 0; border-bottom: 1px solid #efe6cc }
+        .pp-ship { grid-column: 1/-1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem }
+        .pp-ship b { display: block; color: #14532d }
+        .more { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem }
+        .more .mc { padding: .75rem }
+        .more .mc img { width: 100%; height: 190px; object-fit: contain }
 
         @media(max-width:991px) {
-            .pp {
-                grid-template-columns: 1fr;
-                gap: 1.25rem
-            }
-
-            .pp-gal {
-                position: static
-            }
-
-            .more {
-                grid-template-columns: repeat(3, 1fr)
-            }
+            .pp { grid-template-columns: 1fr; gap: 1.25rem }
+            .pp-gal { position: static }
+            .more { grid-template-columns: repeat(3, 1fr) }
         }
 
         @media(max-width:767px) {
-            .pp-gal {
-                grid-template-columns: 1fr
-            }
-
-            .pp-shot {
-                height: 420px;
-                order: -1
-            }
-
-            .pp-th {
-                flex-direction: row;
-                overflow-x: auto
-            }
-
-            .pp-th button {
-                flex: none
-            }
-
-            .pp-buy {
-                grid-template-columns: auto 1fr
-            }
-
-            .pp-buy .btn-wa {
-                grid-column: 1/-1
-            }
-
-            .pp-info,
-            .pp-ship {
-                grid-template-columns: 1fr
-            }
-
-            .more {
-                grid-template-columns: repeat(2, 1fr)
-            }
+            .pp-gal { grid-template-columns: 1fr }
+            .pp-shot { height: 420px; order: -1 }
+            .pp-th { flex-direction: row; overflow-x: auto }
+            .pp-th button { flex: none }
+            .pp-buy { grid-template-columns: auto 1fr }
+            .pp-buy .btn-wa { grid-column: 1/-1 }
+            .pp-info, .pp-ship { grid-template-columns: 1fr }
+            .more { grid-template-columns: repeat(2, 1fr) }
         }
 
-        /* related products */
-        .more .mc a {
-            text-decoration: none
-        }
-
-        .more .mc span {
-            display: block;
-            min-height: 2.6em;
-            margin-top: .6rem;
-            font-size: 1.1rem;
-            line-height: 1.3;
-            font-weight: 800;
-            color: #14532d
-        }
-
-        .more .mc .btn {
-            width: 100%;
-            min-height: 42px;
-            border-radius: 40px;
-            font-size: .95rem;
-            font-weight: 700;
-            border: 2px solid #14532d;
-            color: #14532d
-        }
-
-        .more .mc .btn:hover {
-            background: #14532d;
-            color: #fff
-        }
+        .more .mc a { text-decoration: none }
+        .more .mc span { display: block; min-height: 2.6em; margin-top: .6rem; font-size: 1.1rem; line-height: 1.3; font-weight: 800; color: #14532d }
+        .more .mc .btn { width: 100%; min-height: 42px; border-radius: 40px; font-size: .95rem; font-weight: 700; border: 2px solid #14532d; color: #14532d }
+        .more .mc .btn:hover { background: #14532d; color: #fff }
     </style>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
 </head>
 
 <body>
-    <header class="top">
-        <div class="container bar"><a class="brand" href="index.html#top"><img src="img/logo.png" alt=""></a>
-            <nav class="collapse d-lg-flex menu" id="menu"><a class="nav-link" href="index.html#top">Home</a><a
-                    class="nav-link" href="index.html#story">Taste of Tradition</a><a class="nav-link"
-                    href="index.html#shop">Shop</a><a class="nav-link" href="index.html#about">Vision &
-                    mission</a><!-- <a class="nav-link" href="index.html#policies">Delivery & returns</a> --><a
-                    class="nav-link" href="index.html#contact">Contact</a></nav>
-            <div class="tools"><button class="cartbtn" onclick="location.href='cart.html'" aria-label="Open cart"><svg
-                        width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        aria-hidden="true">
-                        <path d="M3 4h2l2.5 11h10L20 7H6" />
-                        <circle cx="9" cy="20" r="1.3" />
-                        <circle cx="17" cy="20" r="1.3" />
-                    </svg><span id="count">0</span></button><button class="navbar-toggler d-lg-none"
-                    data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu">☰</button></div>
-        </div>
-    </header>
+    <script src="js/header.js"></script>
     <main class="container pg">
+        <div class="shop-head">
+            <h2 class="s-p">Product details</h2>
+            <nav class="breadcrumbs" aria-label="Breadcrumb" id="breadcrumbs"></nav>
+        </div>
         <div id="pd"></div>
     </main>
-    <footer id="contact">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-md-4"><img src="img/logo.png" alt="Atchayam Foods logo">
-                    <p class="mt-3">Masala and millet value-added products. Quality, purity and trust for every
-                        household.</p>
-                </div>
-                <div class="col-6 col-md-2 col-links">
-                    <h3>Menu</h3><a href="index.html#top">Home</a><a href="index.html#story">Taste of Tradition</a><a
-                        href="index.html#shop">Shop</a><a href="index.html#about">Vision & mission</a><a
-                        href="index.html#policies">Delivery & returns</a><a href="index.html#contact">Contact</a>
-                </div>
-                <div class="col-6 col-md-3 col-links">
-                    <h3>Products</h3><a href="index.html#shop" data-cat="Herbal personal care">Herbal personal
-                        care</a><a href="index.html#shop" data-cat="Instant cooking masalas">Instant cooking masalas</a>
-                    <h3 class="mt-3">Policies</h3><a href="index.html#shipping">Shipping and delivery</a><a
-                        href="index.html#returns">Returns and refunds</a>
-                </div>
-                <div class="col-md-3">
-                    <h3>Visit us</h3>
-                    <p>116, 3rd Street, Sammattipuram,<br>Madurai 625016, Tamil Nadu</p>
-                    <p>FSSAI 22423574000132</p>
-                </div>
-            </div>
-            <iframe class="map" title="Atchayam Foods location" loading="lazy"
-                src="https://maps.google.com/maps?q=116,+3rd+Street,+Sammattipuram,+Madurai+625016&output=embed"></iframe>
-            <p class="copy-r">© <span id="year">2026</span> Atchayam Foods. All rights reserved.</p>
-        </div>
-    </footer>
+    <script src="js/footer.js"></script>
     <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/products.js?v=1.1"></script>
-    <script src="js/shop.js?v=1.1"></script>
+    <script src="js/products.js?v=3"></script>
+    <script src="js/shop.js?v=3"></script>
     <script>
         (() => {
             const pd = document.getElementById('pd');
             let i = +new URLSearchParams(location.search).get('id') || 0; if (!P[i]) i = 0;
-            const p = P[i], care = i < 3, cat = care ? 'Herbal personal care' : 'Instant cooking masalas', money = v => v ? '₹' + v : 'Price on WhatsApp', img = k => `img/m${k}.webp`;
-            const about = ['For face and skin care.', 'For hair care.', 'Home-made 21 herb bath powder.', 'For ½ kg chicken, mix 50 g masala with salt and lemon juice. Rest 30 minutes, then fry in a little oil until golden and cooked through. Suits veg and non-veg.', 'For paneer butter masala at home.', 'Perfect for all veg and non-veg gravies.'][i];
-            const ing = i === 2 ? 'White turmeric, green gram, vetiver, korai kilangu, chana dal, hibiscus flower, multani mitti, kasturi turmeric, orange peel, neem leaves, avaram flower, rose petals, magilam flower, basil, babchi seed, calamus, nutmeg, kuppaimeni, holy basil, Indian sarsaparilla, marjoram' : p[5];
+            const p = P[i], care = p[4] === 3, cat = GROUPS[p[4]], money = v => v ? '₹' + v : 'Price on WhatsApp', img = k => `img/m${k}.webp`;
+            const about = PRODUCTS[i].use;
+            const ing = p[5];
             const tags = care ? ['Home-made in Madurai', 'External use only', 'Patch test before first use'] : ['Home-made in Madurai', 'Everyday cooking', 'Check ingredients for allergies'];
-            const pics = [img(i), ...(i === 1 ? [] : [`img/d${i}.webp`]), ...[0, 1, 2].map(k => `img/i${i}${k}.webp`)];
+
+            // Only two images: front and back
+            const pics = [img(i), 'img/Back.webp'];
+
             const rows = [['Brand', 'Atchayam Foods'], ['Category', cat], ['Net weight', p[2] + ' g'], ['Form', 'Powder'], ...(care ? [] : [['FSSAI', '22423574000132']]), ['Manufacturer', '116, 3rd Street, Sammattipuram, Madurai 625016']];
             document.title = p[0] + ' | Atchayam Foods';
-            pd.innerHTML = `<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><a href="index.html#shop">Shop</a><a href="index.html#shop" data-cat="${cat}">${cat}</a><span aria-current="page">${p[0]}</span></nav>
-<div class="pp"><div class="pp-gal"><div class="pp-th">${pics.map((x, k) => `<button type="button" aria-label="Photo ${k + 1}" aria-pressed="${!k}"><img src="${x}" alt=""></button>`).join('')}</div><img class="pp-shot" id="shot" src="${pics[0]}" alt="${p[0]}"></div>
+            document.getElementById('breadcrumbs').innerHTML = `<a href="index.html">Home</a><span class="sep">/</span><a href="shop.html">Shop</a><span class="sep">/</span><a href="shop.html?cat=${p[4]}">${cat}</a><span class="sep">/</span><span class="current" aria-current="page">${p[0]}</span>`;
+            pd.innerHTML = `<div class="pp"><div class="pp-gal"><div class="pp-th">${pics.map((x, k) => `<button type="button" aria-label="Photo ${k + 1}" aria-pressed="${!k}"><img src="${x}" alt=""></button>`).join('')}</div><img class="pp-shot" id="shot" src="${pics[0]}" alt="${p[0]}"></div>
 <div><h1>${p[0]}</h1><p class="pp-ta" lang="ta">${p[1]}</p><p class="pp-price">${money(p[3])} <small>/ ${p[2]} g</small></p><p>${about}</p><ul class="pp-tags">${tags.map(x => `<li>✓ ${x}</li>`).join('')}</ul>
 <div class="pp-buy"><div class="pp-qty"><button type="button" data-step="-1" aria-label="Decrease quantity">−</button><output id="qty">1</output><button type="button" data-step="1" aria-label="Increase quantity">+</button></div>
 <button type="button" class="btn pp-add" data-q="${i}" data-n="1">Add to cart</button><a class="btn btn-wa" id="wa" target="_blank" rel="noopener" href="#"><i class="fa-brands fa-whatsapp fa-xl me-2" aria-hidden="true"></i>Order on WhatsApp</a></div>

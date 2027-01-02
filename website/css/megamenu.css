@@ -1,0 +1,29 @@
+.mega-btn { border: 0; background: none; color: #2b2118; padding: 0 4px; margin-left: -1.2rem; align-self: center; }
+.mega { position: absolute; top: 100%; left: 0; right: 0; background: #fffdf6; border-top: 1px solid #eadfbe; box-shadow: 0 24px 40px #5a3a0026; max-height: calc(100vh - 110px); overflow-y: auto; text-align: left; z-index: 20; }
+.mega[hidden] { display: none; }
+.mega-grid { display: grid; grid-template-columns: 260px minmax(0, 1fr); grid-template-rows: repeat(4, auto) 1fr; column-gap: 40px; row-gap: 6px; padding-block: 28px; }
+.mega-tab { grid-column: 1; border: 0; background: none; text-align: left; padding: 14px 18px; border-radius: 12px; font-weight: 700; color: #2b2118; }
+.mega-tab small { display: block; font-weight: 400; opacity: .7; }
+.mega-tab[aria-expanded="true"] { background: #14532d; color: #fff; }
+.mega-pane { display: none; grid-column: 2; grid-row: 1 / -1; }
+.mega-pane.on { display: block; }
+.mega-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 16px; }
+.mega-head strong { font-size: 1.35rem; color: #14532d; }
+.menu .mega-head a { color: #a8120f; text-decoration: underline; }
+.mega ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
+.mega li a { display: flex; align-items: center; gap: 14px; height: 100%; padding: 12px; border-radius: 14px; background: #fff; border: 1px solid #f0e6c8; text-decoration: none; line-height: 1.25; }
+.mega li a:hover, .mega li a:focus-visible { border-color: #f2b824; background: #fff7dc; }
+.mega img { width: 56px; height: 80px; object-fit: cover; border-radius: 6px; flex: none; }
+.mega li small { display: block; font-weight: 400; font-size: .8rem; opacity: .7; margin-top: 2px; }
+.mega li b { display: block; font-size: .85rem; color: #a8120f; margin-top: 6px; }
+.menu .mega-foot { display: block; text-align: center; padding: 14px; background: #fff0c4; color: #14532d; }
+@media (max-width: 1199px) { .mega-grid { grid-template-columns: 220px minmax(0, 1fr); column-gap: 24px; } .mega ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 991px) {
+  .mega-btn { padding: 0 12px; }
+  .mega { position: static; order: 9; flex-basis: 100%; max-height: 65vh; box-shadow: none; }
+  .mega-grid { display: block; padding-block: 12px; }
+  .mega-tab { width: 100%; margin-top: 6px; background: #fff; }
+  .mega-head { margin: 12px 0; }
+  .mega-head strong { display: none; }
+  .mega ul { grid-template-columns: 1fr; gap: 8px; }
+}
